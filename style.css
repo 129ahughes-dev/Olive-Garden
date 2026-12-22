@@ -1,65 +1,86 @@
-html {
-  height: 100%;
-  background: 50% 50% no-repeat
-    url('data:image/svg+xml,<svg viewBox="-20 -5 60 40" width="140" xmlns="http://www.w3.org/2000/svg" opacity="0.2"><path d="M1 8l11-7 11 7v8l-11 7-11-7zm0 0l11 8 11-8m0 8L12 8 1 16M12 1v7m0 8v7" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"/><text x="-12" y="32" font-size="5" font-family="monospace" fill="currentColor">Built on CodePen</text></svg>');
-}
 body {
-  background-color: #ffffff;
-  font-family: system-ui;
-  color: #1e1e1e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #222;
+    box-sizing: border-box;
 }
 
-h1 {
-font-size: 3rem;  
+.banner {
+    background-color: #fff;
+    width: 300px;
+    height: 150px;
+    border-radius: 10px;
+    position: relative;
+    text-align: center;
 }
 
-h2 {
-  font-size: 2.5rem
+.banner img {
+    width: 80px;
+    position: absolute;
+    right: -40px;
+    top: -50px;
+    transform: rotate(30deg);
 }
 
-strong {
-  font-size: 1.5rem
+.closed h1 {
+    background-color: #ccc;
+    width: 300px;
+    font-family: "Poller One", sans-serif;
+    padding: 5px 0;
+    margin-bottom: 18px;
 }
 
-span {
-  font-size: 1.5rem
+.closed p, .closed h2 {
+    background-color: #fff;
+    width: 300px;
+    font-size: 35px;
+    line-height: .02;
+    font-family: "Berkshire Swash", serif;
 }
 
-p {
-  font-size: 1.5rem
+.closed p {
+    font-size: 15px;
 }
 
-#header {
-  background-color: #54301a;
-  text-align: center;
-  padding: 20px 20px;
-  color: #ffffff;
+.pin {
+    position: absolute;
+    top: -150px;
+    left: 45%;
+    color: #fff;
 }
 
-#footer {
-  background-color: #2a471e;
-  text-align: center;
-  padding: 5px 20px;
-  color: #ffffff;
+.lines {
+    position: relative;
+    top: 150px;
+    background-color: #ccc;
 }
 
-.category {
-  padding: 10px 10px;
-}
-#drinks {
-  background-color: #2a471e;
-  color: #ffffff;
-}
-
-#appetizers {
-  background-color: #a8ad00;
-}
-
-#classic-entrees {
-  background-color: #2a471e;
-  color: #ffffff;
+.lines::before {
+    content: "";
+    display: block;
+    width: 158px;
+    height: 2px;
+    left: 7%;
+    background-color: #ddd;
+    position: absolute;
+    top: -220px;
+    transform: rotate(120deg);
 }
 
-#desserts {
-  background-color: #f3e2d2;
+.lines::after {
+    content: "";
+    display: block;
+    width: 158px;
+    height: 2px;
+    right: 13%;
+    background-color: #ddd;
+    position: absolute;
+    top: -220px;
+    transform: rotate(240deg);
+}
+
+.banner:hover {
+    transform: rotate(-10deg);
 }
